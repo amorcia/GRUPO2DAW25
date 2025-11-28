@@ -1,0 +1,125 @@
+/* --- IMPORTAR FUENTE MODERNA (Poppins) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* --- VARIABLES DE COLOR --- */
+:root {
+    --primary-color: #2ecc71; /* Verde Esmeralda */
+    --primary-dark: #27ae60;  /* Verde Oscuro */
+    --accent-color: #34495e;  /* Azul Grisáceo Oscuro (Sidebar) */
+    --text-color: #333333;
+    
+    /* CAMBIO AQUÍ: Azul claro suave para el fondo */
+    --bg-color: #e3f2fd;      
+    
+    --white: #ffffff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    /* Dejamos espacio a la izquierda para el menú fijo */
+    padding-left: 260px; 
+    line-height: 1.6;
+}
+
+/* --- MENÚ LATERAL (SIDEBAR) --- */
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 260px;
+    background-color: var(--accent-color);
+    position: fixed; /* Fijo a la izquierda */
+    height: 100%;
+    overflow: auto;
+    top: 0;
+    left: 0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+/* Título o Logo del menú */
+ul.navbar::before {
+    content: "🍏 Alimentos APP";
+    color: var(--white);
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+ul.navbar li {
+    width: 100%;
+}
+
+ul.navbar a {
+    display: block;
+    color: rgba(255,255,255,0.8);
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 500;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+/* Efecto Hover en el menú */
+ul.navbar a:hover {
+    background-color: rgba(255,255,255,0.05);
+    color: var(--white);
+    border-left: 4px solid var(--primary-color);
+    padding-left: 35px; /* Pequeño desplazamiento a la derecha */
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+#contenido {
+    margin: 40px auto; /* Centrado vertical con margen */
+    max-width: 1100px; /* Ancho máximo */
+    padding: 0 40px;
+}
+
+/* --- TÍTULOS --- */
+h1 {
+    color: var(--accent-color);
+    font-weight: 600;
+    margin-bottom: 10px;
+    border-bottom: 3px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h2, h3 {
+    color: var(--primary-dark);
+}
+
+/* --- TARJETAS (Para formularios o ver detalles) --- */
+.card, form {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+/* --- TABLAS (Listado de alimentos) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    background-color: var(--white);
+    border-radius: 8px; /* Bordes redondeados */
+    overflow: hidden;   /* Para que los bordes redondeados funcionen */
+    box-shadow: var(--shadow);
+}
+
+table thead tr {
+    background-color: var(--
